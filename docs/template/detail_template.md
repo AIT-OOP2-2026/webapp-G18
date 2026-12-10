@@ -12,7 +12,7 @@
 | --- | --- |
 | 機能名 | （例: 注文データの登録・一覧・編集 / カテゴリ別集計グラフ） |
 | 担当者 | （氏名 / GitHub ID） |
-| 作業ブランチ名 | （`feat/`・`fix/`・`docs/`・`delete/` のプレフィックスを付けて記入。例: `feat/order-crud`, `fix/order-validation`, `docs/order-design`, `delete/unused-sample`） |
+| 作業予定ブランチ名 | （`feat/`・`fix/`・`delete/` のプレフィックスを付けて記入。例: `feat/order-crud`, `fix/order-validation`,  `delete/unused-sample`） |
 | 関連 Issue / PR | （あればリンクや番号を記入） |
 | ステータス | 設計中 / レビュー待ち / 実装中 / 完了 |
 | 機能の概要・目的 | （この機能でユーザーができること・解決したいことを 1〜3 文で記入） |
