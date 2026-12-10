@@ -32,6 +32,11 @@ Flask==3.1.3
 peewee==4.5.3
 ```
 
+## パッケージの導入
+```bash
+pip install -r requirements.txt
+```
+
 ## 使い方: usage
 
 > このリポジトリのアプリを動作させるために行う手順を詳細に書いてください。
